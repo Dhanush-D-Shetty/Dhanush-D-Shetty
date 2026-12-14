@@ -17,18 +17,21 @@ Building scalable web applications, enterprise digital signage platforms, and hi
 
 ### 👨‍💻 About Me
 
-I specialize in engineering responsive, data-driven user interfaces with **Vue 3 (Pinia, Vite)** and full-stack web ecosystems using **Node.js**, **Express.js**, and **WordPress Multisite**. Whether architecting complex multi-zone layout editors or deploying self-service airport kiosks serving thousands of daily passengers, I focus on clean component architecture, performance, and reliable production delivery.
+I'm a Software Developer at **STRATACACHE** with 2+ years of experience building production web applications, enterprise digital signage platforms, and self-service kiosk systems. I specialize in responsive, data-driven user interfaces with **Vue 3 (Pinia, Vite)**, and I work across the full stack with **Node.js**, **Express.js**, **Strapi**, and **WordPress Multisite**. I focus on clean component architecture, performance, real-time data integrations, and reliable production delivery.
 
-- 🔭 **Current Focus:** Architecting the frontend of the **AMP Experience Platform**—an enterprise digital signage CMS featuring live interactive playout previews, RBAC/MFA workflows, and real-time device monitoring.
-- 🧪 **Engineering Mindset:** Experienced in technical R&D, proof-of-concept (PoC) evaluations, automated CI/CD pipelines, and containerized Linux/Docker environments.
+- 🔭 **Current Focus:** Building the frontend of the **AMP Experience Platform**, an enterprise digital signage CMS (modernizing AMP-Engine) with live interactive playout previews, RBAC/MFA workflows, and real-time device monitoring.
+- 🧪 **Engineering Mindset:** Experienced in technical R&D, proof-of-concept (PoC) evaluations, CI/CD pipelines, and containerized Linux/Docker environments. I've run tooling evaluations that led to real decisions, from adopting Wiki.js for engineering documentation to advising against a Strapi-based multi-site migration after identifying requirement gaps.
 - 🤝 **Looking For:** Mid-level **Frontend Engineer** or **Full-Stack Developer** roles where I can build high-impact web products and own complex UI architectures.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Frontend & UI Engineering**  
+**Languages**  
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Frontend & UI Engineering**  
 ![Vue.js](https://img.shields.io/badge/Vue.js_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=vuedotjs&logoColor=black)
@@ -57,33 +60,49 @@ I specialize in engineering responsive, data-driven user interfaces with **Vue 3
 
 ---
 
+### 💼 Experience
+
+**Software Developer — STRATACACHE** *(Nov 2024 – Present)*
+- Building the frontend of the **AMP Experience Platform** (Vue 3, Pinia, Vite) to modernize an enterprise digital signage CMS, integrating with a Fastify BFF API across media/playlist management, multi-zone layout editing with live playout preview, RBAC/MFA workflows, and device monitoring.
+- Designed and developed scalable full-stack solutions for critical business operations using Vue.js and modern web technologies.
+- Led technical R&D and PoC evaluations to guide tooling decisions: implemented **Wiki.js** as the central engineering documentation hub for the AMP Experience Platform, and evaluated **Strapi** for a multi-site migration before advising against it.
+- Solely manage and maintain the STRATACACHE Asia-Pacific website and its multi-regional **WordPress Multisite** network: new pages, blog publishing, performance optimization, and ongoing updates.
+
+---
+
 ### 🚀 Featured Production Work
 
 > *Note: Most of my production work lives in private enterprise repositories for government and aviation clients. Here is an overview of the systems I have engineered:*
 
 #### 1. **AMP Experience Platform** *(Enterprise Digital Signage CMS — Ongoing)*
-* **Role & Architecture:** Building the Vue 3 frontend (`Pinia`, `Vite`) integrating with a Fastify BFF API supporting **444 CMS operations**, RBAC/MFA security, and async Redis workers.
-* **Key Deliverables:** Engineered modules for hierarchical media/playlist management, approval workflows, multi-zone layout editing with **live interactive playout preview** (video pooling, timeline scrubbing, rule simulation), scheduling, and device monitoring.
+* **Role & Architecture:** Building the Vue 3 frontend (`Pinia`, `Vite`) of a full-stack TypeScript monorepo, backed by a **Fastify 5** BFF API supporting **444 CMS operations**, RBAC/MFA security, and an async Redis worker.
+* **Key Deliverables:** Engineered UI modules for hierarchical media/playlist management, approval workflows, multi-zone layout editing with **live interactive playout preview** (video pooling, timeline scrubbing, rule simulation), scheduling, device monitoring, and analytics.
 
 #### 2. **DIAL Virtual Helpdesk Kiosk** *(Delhi International Airport)*
-* **Role & Architecture:** Developed a terminal-wide self-service kiosk web application using **Vue.js 3** designed for continuous high-traffic airport environments.
-* **Key Deliverables:** Integrated **real-time XML flight feeds** and interactive terminal wayfinding to assist thousands of daily passengers with live flight tracking and navigation.
+* **Role & Architecture:** Developed a terminal-wide self-service kiosk system using **Vue.js 3**, designed for continuous high-traffic airport environments.
+* **Key Deliverables:** Integrated **real-time XML flight feeds** and interactive wayfinding to assist thousands of daily passengers with live flight tracking and navigation.
 
 #### 3. **GOVTech Singapore — ServiceSG Kiosk** *(Government Citizen Services)*
-* **Role & Architecture:** Built a responsive self-service kiosk interface using **Vue.js 3** tailored for public-sector accessibility and reliability.
-* **Key Deliverables:** Streamlined citizen navigation across multi-tier government service categories and implemented **QR-code mobile handoffs** for instant document downloads.
+* **Role & Architecture:** Built a responsive kiosk application using **Vue.js 3**, tailored for public-sector accessibility and reliability.
+* **Key Deliverables:** Enhanced user engagement with **QR-based downloads** and data-driven content updates across government service categories.
 
 #### 4. **STRATACACHE Asia-Pacific Web Platform** ([stratacache-apac.com](https://stratacache-apac.com))
-* **Role & Ownership:** Solely manage and maintain the multi-regional APAC **WordPress Multisite** network spanning 4+ international markets.
-* **Key Deliverables:** Led new page rollouts, Divi theme customizations, technical SEO optimizations, and ongoing performance tuning.
+* **Role & Ownership:** Solely manage the APAC website and its **WordPress Multisite** network (previously the Scala APAC network) spanning 4+ international markets.
+* **Key Deliverables:** New page builds, blog publishing, Divi theme customization, technical SEO, and ongoing performance and content updates.
+
+---
+
+### 🎓 Education
+
+**Bachelor of Engineering** *(2017 – 2021)*
 
 ---
 
 ### 📊 GitHub Activity & Contributions
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Dhanush's GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Dhanush's GitHub Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
 </div>
 
 ---
