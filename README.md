@@ -5,7 +5,7 @@
 
 Building scalable web applications, enterprise digital signage platforms, and high-traffic self-service kiosk systems for enterprise and government clients.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanush-d-shetty-843bb4264)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanushdshetty-dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://shetty-portfolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanushdinesh29@gmail.com)
 
@@ -17,7 +17,7 @@ Building scalable web applications, enterprise digital signage platforms, and hi
 
 ### 👨‍💻 About Me
 
-I'm a Software Developer at **STRATACACHE** with 2+ years of experience building production web applications, enterprise digital signage platforms, and self-service kiosk systems. I specialize in responsive, data-driven user interfaces with **Vue 3 (Pinia, Vite)**, and I work across the full stack with **Node.js**, **Express.js**, **Strapi**, and **WordPress Multisite**. I focus on clean component architecture, performance, real-time data integrations, and reliable production delivery.
+I'm a Software Developer at **STRATACACHE Asia-Pacific** with 2+ years of experience building production web applications, enterprise digital signage platforms, and self-service kiosk systems. I specialize in responsive, data-driven user interfaces with **Vue 3 (Pinia, Vite)**, and I work across the full stack with **Node.js**, **Express.js**, **Strapi**, and **WordPress Multisite**. I focus on clean component architecture, performance, real-time data integrations, and reliable production delivery.
 
 - 🔭 **Current Focus:** Building the frontend of the **AMP Experience Platform**, an enterprise digital signage CMS (modernizing AMP-Engine) with live interactive playout previews, RBAC/MFA workflows, and real-time device monitoring.
 - 🧪 **Engineering Mindset:** Experienced in technical R&D, proof-of-concept (PoC) evaluations, CI/CD pipelines, and containerized Linux/Docker environments. I've run tooling evaluations that led to real decisions, from adopting Wiki.js for engineering documentation to advising against a Strapi-based multi-site migration after identifying requirement gaps.
@@ -62,7 +62,7 @@ I'm a Software Developer at **STRATACACHE** with 2+ years of experience building
 
 ### 💼 Experience
 
-**Software Developer — STRATACACHE** *(Nov 2024 – Present)*
+**Software Developer — STRATACACHE Asia-Pacific** *(Nov 2024 – Present)*
 - Building the frontend of the **AMP Experience Platform** (Vue 3, Pinia, Vite) to modernize an enterprise digital signage CMS, integrating with a Fastify BFF API across media/playlist management, multi-zone layout editing with live playout preview, RBAC/MFA workflows, and device monitoring.
 - Designed and developed scalable full-stack solutions for critical business operations using Vue.js and modern web technologies.
 - Led technical R&D and PoC evaluations to guide tooling decisions: implemented **Wiki.js** as the central engineering documentation hub for the AMP Experience Platform, and evaluated **Strapi** for a multi-site migration before advising against it.
